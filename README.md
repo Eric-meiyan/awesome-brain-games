@@ -36,6 +36,7 @@ A curated list of awesome free online brain games, IQ tests, and cognitive train
 | ⭐ [Abstract Reasoning — IQ Game](https://iqgame.online/game8-abstract-reasoning.html) | Find patterns in abstract shapes and sequences | ✅ Free |
 | [Sudoku.com](https://sudoku.com/) | Classic number puzzle | ✅ Free |
 | [Chess.com Puzzles](https://www.chess.com/puzzles) | Chess tactics training | Freemium |
+| [CheckersClub Puzzles](https://checkersclub.com/puzzles) | Interactive checkers puzzles with American, Spanish, Brazilian, and International draughts variants | ✅ Free |
 | [2048](https://play2048.co/) | Addictive number sliding puzzle | ✅ Free |
 
 ## Math & Calculation
